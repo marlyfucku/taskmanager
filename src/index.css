@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+html.light { --bg: #ffffff; --text: #0f172a; }
+html.dark  { --bg: #0b1220; --text: #e6eef8; }
+
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color .25s ease, color .25s ease;
+}
+
+
+.bg-surface-light { background-color: #f8fafc; }
